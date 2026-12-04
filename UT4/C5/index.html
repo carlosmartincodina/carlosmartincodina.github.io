@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="css/styles.css">
+    <title>Actividad C5</title>
+</head>
+<body>
+    <button id="botonDePrueba">Púlsame</button>
+    <button id="cambiarColorFondo">Púlsame para cambiar el color del fondo</button>
+    <p id="texto">Pasa el raton por aqui</p>
+
+    <button class="btn-hamburguesa">☰</button>
+    
+    <nav class="menu">
+        <a href="#">Inicio</a>
+        <a href="#">Servicios</a>
+        <a href="#">Contacto</a>
+    </nav>
+
+    <section class="faq">
+    <h2>Preguntas frecuentes</h2>
+
+    <details>
+        <summary>¿Cómo te llamas?</summary>
+        <p>- Me llamo Carlos.</p>
+    </details>
+
+    <details>
+        <summary>¿Cuántos años tienes?</summary>
+        <p>- Tengo 22 años.</p>
+    </details>
+
+    <details>
+        <summary>¿Qué estudias?</summary>
+        <p>- Estudio Desarrollo de Aplicaciones Web.</p>
+    </details>
+</section>
+
+    <!--C5-->
+    <section class="pestanas">
+        <div class="pestanas-botones">
+            <button class="pestana-btn activa" data-panel="info">Información</button>
+            <button class="pestana-btn" data-panel="opiniones">Opiniones</button>
+        </div>
+        <div class="pestana-panel activo" id="info">
+            <p>Información del producto: material resistente, disponible en varios colores.</p>
+        </div>
+        <div class="pestana-panel" id="opiniones">
+            <p>Opiniones de clientes: "Muy buen producto" y "Llegó rápido".</p>
+        </div>
+    </section>
+
+    <section class="carrusel">
+        <div class="carrusel-imagenes">
+            <img class="activa" alt="Radios antiguas apiladas con luces encendidas" src="img/radio1-400.jpg">
+            <img alt="Radios antiguas en blanco y negro" src="img/radio2-400.jpg">
+            <img alt="Radios antiguas apiladas en tonos cálidos" src="img/radio3-400.jpg">
+        </div>
+        <button id="carrusel-anterior">Anterior</button>
+        <button id="carrusel-siguiente">Siguiente</button>
+    </section>
+
+    <script src="js/app.js" defer></script>
+</body>
+</html>
