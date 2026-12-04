@@ -1,0 +1,70 @@
+.oscuro {
+    background-color: black;
+    color: white;
+}
+
+#texto:hover {
+    color: red;
+}
+/* C3 */
+.btn-hamburguesa {
+    display: none;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+@media (max-width: 768px) {
+    .btn-hamburguesa {
+        display: block;
+    }
+    .menu {
+        display: none;      
+        flex-direction: column;
+    }
+    .menu.abierto {
+        display: flex;
+    }
+}
+/* C4 */
+.faq summary {
+    cursor: pointer
+}
+
+.faq summary:hover {
+    color: blue
+}
+/* C5: Pestañas */
+.pestana-panel {
+    display: none;
+}
+
+.pestana-panel.activo {
+    display: block;
+}
+
+.pestana-btn.activa {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* C5: Carrusel */
+.carrusel-imagenes img {
+    display: none;
+    max-width: 100%;
+}
+
+.carrusel-imagenes img.activa {
+    display: block;
+}
+
+.error-email { 
+    color: #c00;
+    font-size: 0.9em;
+    display: block;
+}
+.campo-invalido {
+    border: 2px solid #c00
+}
